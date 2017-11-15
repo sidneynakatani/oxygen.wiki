@@ -17,8 +17,9 @@
 
 ### Where can be applicated?
 
+Flyweight can be used in applications such text editor, where the same characters are used several times in the text.
 
- Flyweight can be used in applications such text editor, where the same characters are used several times in the text.
+![Flow](https://github.com/sidneynakatani/oxygen/blob/master/resource/img/fly.png)
 
 
 
