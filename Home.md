@@ -8,6 +8,8 @@
 
  This pattern tries to reuse already existing similar type of object stored and create a new object when no matching object is found.
 
+ Flyweight is like Singleton designer pattern with a difference that Flyweight is instantiated only when used. 
+
 ### Flyweight solve
 
 * Large number of object should be supported efficiently;
