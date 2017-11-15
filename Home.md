@@ -14,3 +14,11 @@
 
 * Large number of object should be supported efficiently;
 * Use sharing to support large number of objects efficiently.
+
+### Where can be applicated?
+
+
+ Flyweight can be used in applications such text editor, where the same characters are used several times in the text.
+
+
+
