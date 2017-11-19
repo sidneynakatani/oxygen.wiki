@@ -21,5 +21,8 @@ Flyweight can be used in applications such text editor, where the same character
 
 ![Flow](https://github.com/sidneynakatani/oxygen/blob/master/resource/img/fly.png)
 
+### More
+[Article about Flyweight (Portuguese version)](https://nakatech.herokuapp.com/article/flyweight.html)
+
 
 
